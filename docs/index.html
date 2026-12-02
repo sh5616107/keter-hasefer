@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>כתר הספר</title>
+<meta name="description" content="כתר הספר: תוכנה לעימוד ספרי קודש בעברית. מקובץ Word לספר מוכן לדפוס, עם הערות שוליים, טורים, עיטורים, שער ותוכן עניינים.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24h24l2-14-7 5-7-9-7 9-7-5z" fill="#d39a5e"/><rect x="4" y="25.5" width="24" height="3" rx="1" fill="#d39a5e"/></svg>כתר הספר</a>
+    <nav aria-label="ראשי">
+      <a href="#features">יכולות</a>
+      <a href="#how">איך זה עובד</a>
+      <a href="#ornaments">עיטורים</a>
+      <a href="guide.html">מדריך</a>
+      <a href="#faq">שאלות</a>
+    </nav>
+    <a class="btn main" href="https://github.com/sh5616107/keter-hasefer/releases/latest">הורדה</a>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>כתר הספר</h1>
+      <p class="sub">עימוד ספרי קודש בעברית, מקובץ Word ועד PDF מוכן לבית הדפוס.</p>
+      <div class="cta">
+        <a class="btn main" href="https://github.com/sh5616107/keter-hasefer/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg>הורדה ל-Windows</a>
+        <a class="btn ghost" href="guide.html">למדריך המלא</a>
+      </div>
+      <div class="facts">
+        <span><b>בלי חיבור</b> לרשת</span>
+        <span><b>בלי חשבון</b> והרשמה</span>
+        <span><b>קובץ אחד</b> לכל ספר</span>
+      </div>
+    </div>
+    <div class="spread" id="spread" role="img" aria-label="פריסה של שני עמודים מעומדים: כותרת פרק עם עיטור, טקסט בשני טורים, כותרת עליונה והערות שוליים בתחתית"></div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>כל מה שספר תורני צריך, במקום אחד</h2>
+      <p class="lead">כותבים או מביאים את הטקסט מ-Word, בוחרים עיצוב, והתוכנה מעמדת את הספר כמו שמעמדים ספר קודש: עם הערות בתחתית העמוד, טורים שווים, כותרות עליונות ומספרי עמודים באותיות.</p>
+    </div>
+
+    <article class="feat">
+      <div class="txt">
+        <h3>הכול על מסך אחד</h3>
+        <p>מימין חלקי הספר, באמצע העמודים כפי שיודפסו, ומשמאל העיצוב. כל שינוי מופיע בעמוד מיד, וגם השמירה אוטומטית.</p>
+        <ul>
+          <li>שלושה מצבי עבודה: כתיבה, רגיל ועימוד (<kbd>F6</kbd>).</li>
+          <li>ארבע תצוגות: עמוד, פריסה, רשת וגלילה רציפה.</li>
+          <li>״מה לעשות?״ (<kbd>Ctrl+K</kbd>): כותבים ״שני טורים״ או ״הגדל הערות״, וזה קורה.</li>
+        </ul>
+      </div>
+      <figure class="shot" style="margin:0"><img src="img/workspace.webp" width="1440" height="900" alt="מסך העבודה של כתר הספר: חלקי הספר מימין, עמוד מעומד באמצע ופאנל העיצוב משמאל" loading="lazy"></figure>
+    </article>
+
+    <article class="feat">
+      <div class="txt">
+        <h3>מ-Word לספר, בלי להקליד מחדש</h3>
+        <p>בוחרים קובץ Word אחד או כמה, והתוכנה מביאה את הטקסט עם הכותרות, הסגנונות והערות השוליים. כל קטע משויך לחלק בספר: הקדמה, גוף הספר או נספחים.</p>
+        <ul>
+          <li>סגנונות הכותרת של הקובץ נשמרים בשמם, למשל ״שם הכותב״.</li>
+          <li>אין סגנונות? הכותרות מזוהות לפי גודל, הדגשה ואורך השורה.</li>
+          <li>אפשר להוסיף עוד קבצים לכל מקום בספר, גם אחר כך.</li>
+        </ul>
+      </div>
+      <figure class="shot pad" style="margin:0"><img src="img/word-import.webp" width="1168" height="580" alt="ייבוא קובץ Word: סגנונות הכותרת שנמצאו בקובץ ושיוך הקטעים לחלקי הספר" loading="lazy"></figure>
+    </article>
+
+    <article class="feat">
+      <div class="txt">
+        <h3>הערות שוליים כמו בספרי קודש</h3>
+        <p>הערות בתחתית העמוד, בספרות או באותיות, שמתחילות מחדש בכל עמוד או בכל פרק. הערה ארוכה ממשיכה לעמוד הבא, והטקסט יורד בדיוק עד הקו.</p>
+        <ul>
+          <li>קו הפרדה לבחירה: קו קצר, כפול, עם מעוין, עם מילים, או עיטור מהספרייה.</li>
+          <li>מספר הערה מורם, או בגודל מלא עם נקודה (א.).</li>
+          <li>הוספת הערה במקום הסמן: <kbd>Ctrl+Alt+F</kbd>.</li>
+        </ul>
+      </div>
+      <figure class="shot" style="margin:0;max-width:460px;margin-inline:auto"><img src="img/page-notes.webp" width="1123" height="1536" alt="עמוד מעומד עם כותרת עליונה, טקסט מיושר והערת שוליים מתחת לקו עם מעוין" loading="lazy"></figure>
+    </article>
+
+    <article class="feat">
+      <div class="txt">
+        <h3>עיצוב צעד אחר צעד</h3>
+        <p>שמונה שלבים קצרים עם דוגמאות לבחירה: עיצוב, עמוד, כותרת עליונה, פסקאות, סגנונות, הערות, שער ותוכן. מי שרוצה דיוק עובר ל״הגדרות״ ומקליד כל ערך.</p>
+        <ul>
+          <li>תבניות מוכנות: ספר עיון, שו״ת, פירוש, קונטרס, סידור.</li>
+          <li>מילה ראשונה מודגשת עם חלון, מספור פסקאות באותיות, שורה אחרונה ממורכזת.</li>
+          <li>סגנונות טקסט משלכם: ציטוט מוזח, אותיות קטנות, שורה במרכז.</li>
+        </ul>
+      </div>
+      <figure class="shot" style="margin:0"><img src="img/notes-panel.webp" width="1400" height="860" alt="פאנל העיצוב בשלב ההערות, עם בחירת סימון, גודל אותיות וקו ההפרדה" loading="lazy"></figure>
+    </article>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="grid">
+      <div><h3>טורים שווים</h3><p>טור אחד עד ארבעה, עם קו בין הטורים. הטורים נגמרים באותו גובה, גם בסוף קטע.</p></div>
+      <div><h3>כותרות עליונות</h3><p>שם הפרק ושם הספר, כותרת שמחולקת סביב הענין, או כותרת עם קו עד מספר העמוד.</p></div>
+      <div><h3>עמוד שער</h3><p>שם הספר, תת־כותרת, המחבר, מקום ושנה, בתוך שער מצויר או מסגרת מהספרייה.</p></div>
+      <div><h3>תוכן עניינים</h3><p>נבנה לבד מהכותרות, עם נקודות עד מספר העמוד ועם הזחה לכל רמה.</p></div>
+      <div><h3>הקדשה ועילוי נשמת</h3><p>עמודים מוכנים מטופס פשוט, במסגרת מתאימה.</p></div>
+      <div><h3>עמודי חוצץ</h3><p>שם המדור בעמוד לבד, והטקסט שאחריו מתחיל בעמוד חדש.</p></div>
+      <div><h3>ניקוד וטעמים</h3><p>בחירת תו, ניקוד וטעמי מקרא, ובדיקה שהגופן תומך בהם.</p></div>
+      <div><h3>הגהה</h3><p>סוגריים שלא נסגרו, רווחים ופיסוק, גרש וגרשיים, ניקוד שבור ושם ה׳ במלואו (<kbd>F7</kbd>).</p></div>
+      <div><h3>שגיאות עימוד</h3><p>שורה בודדת, כותרת בתחתית העמוד, טורים לא שווים. תיקון בלחיצה (<kbd>F8</kbd>).</p></div>
+      <div><h3>PDF לדפוס</h3><p>גופנים מוטמעים, גלישה וסימני חיתוך, ובדיקה לפני דפוס. או PDF קל להגהה.</p></div>
+      <div><h3>חיפוש והחלפה</h3><p>בכל הספר או בחלק אחד (<kbd>Ctrl+H</kbd>).</p></div>
+      <div><h3>שמירה בטוחה</h3><p>שמירה אוטומטית, ביטול ושחזור, ונעילה שמונעת פתיחה כפולה של אותו ספר.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>ארבעה צעדים עד הדפוס</h2>
+      <p class="lead">רוב הספרים עוברים את כל הדרך בתוך שעה. את הכול אפשר לשנות אחר כך, והעימוד מתעדכן מעצמו.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>ספר חדש</h3><p>שם הספר והמחבר, סגנון העימוד וגודל העמוד. ואז קובץ Word, הדבקה, או דף ריק.</p></li>
+      <li><h3>חלקים וטקסט</h3><p>שער, הקדמה, גוף הספר ונספחים. גוררים כדי לשנות סדר, ועורכים בלשונית ״טקסט״.</p></li>
+      <li><h3>עיצוב</h3><p>שמונה שלבים עם דוגמאות, או הגדרות מדויקות במילימטרים ובנקודות.</p></li>
+      <li><h3>בדיקה וייצוא</h3><p>מתקנים את שגיאות העימוד, עוברים על ההגהה, ומייצאים PDF לבית הדפוס.</p></li>
+    </ol>
+    <figure class="shot" style="margin:clamp(28px,4vw,48px) 0 0"><img src="img/new-book.webp" width="1280" height="860" alt="חלון ספר חדש: שם הספר והמחבר, סגנון העימוד, גודל העמוד ומקור הטקסט" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="band orn-band" id="ornaments">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>ספריית עיטורים מקורית</h2>
+      <p class="lead">כמאה עיטורים, מסגרות ושערים שצוירו במיוחד לתוכנה, בלי זכויות של אחרים. מתחת לכותרת, בסוף חבורה, בקו ההערות ובשער. ואפשר גם להוסיף תיקייה עם עיטורים משלכם.</p>
+    </div>
+    <div class="orn-wall">
+      <figure><img src="orn/div-pomegranates.svg" alt="עיטור רימונים" loading="lazy"></figure>
+      <figure><img src="orn/calli-div-03.svg" alt="עיטור קליגרפי" loading="lazy"></figure>
+      <figure><img src="orn/div-vine-leaves.svg" alt="עיטור גפן ועלים" loading="lazy"></figure>
+      <figure class="end"><img src="orn/end-fleuron.svg" alt="עיטור סוף חבורה" loading="lazy"></figure>
+      <figure><img src="orn/div-swell-diamond.svg" alt="קו מתעבה ומעוין" loading="lazy"></figure>
+      <figure class="end"><img src="orn/end-pomegranate.svg" alt="עיטור רימון לסוף חבורה" loading="lazy"></figure>
+      <figure><img src="orn/calli-div-07.svg" alt="עיטור קליגרפי" loading="lazy"></figure>
+      <figure><img src="orn/div-leaf-spray.svg" alt="ענף עלים" loading="lazy"></figure>
+    </div>
+    <div class="gates">
+      <figure class="shot" style="margin:0"><img src="img/gates.webp" width="1600" height="1455" alt="שישה שערים מצוירים לעמוד השער, כל אחד עם שם הספר, תת־הכותרת והמחבר" loading="lazy"></figure>
+      <div>
+        <h3 style="font-size:clamp(26px,2.6vw,34px);margin-bottom:12px">שערים לעמוד השער</h3>
+        <p>עמודים, קשתות, גפן ורימונים. העמודים של השער נמתחים לגובה העמוד, והטקסט נכנס בדיוק בין הראש לבסיס.</p>
+        <p>ספריית העיטורים יורדת מתוך התוכנה בלחיצה אחת, פחות ממגה־בייט, ומתעדכנת כשיוצאים עיטורים חדשים.</p>
+        <a class="btn ghost" href="guide.html#ornaments" style="margin-top:8px">איך מוסיפים עיטור</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap" style="max-width:860px">
+    <h2 style="margin-bottom:24px">שאלות נפוצות</h2>
+    <details><summary>על איזה מחשב התוכנה עובדת?</summary><p>על Windows 10 ו-11, 64 ביט. מורידים את קובץ ההתקנה מדף ההורדות ומריצים אותו. אחרי ההתקנה התוכנה מודיעה כשיש גרסה חדשה.</p></details>
+    <details><summary>צריך חיבור לאינטרנט?</summary><p>לא. הכול רץ על המחשב, והספר נשמר כקובץ אחד בסיומת ‎.tok. האינטרנט נדרש רק להורדת ספריית העיטורים ולעדכוני גרסה, וגם את הספרייה אפשר לייבא מקובץ.</p></details>
+    <details><summary>אילו גופנים אפשר להשתמש?</summary><p>כל גופן עברי שמותקן ב-Windows. יש גופנים מובנים כמו Frank Ruhl Libre ו-David Libre, והתוכנה בודקת שהגופן כולל את כל האותיות, הניקוד והטעמים שבספר.</p></details>
+    <details><summary>מה עם קובץ Word שאין בו סגנונות?</summary><p>התוכנה מזהה כותרות לפי גודל הגופן, ההדגשה והאורך הקצר של השורה, ומציגה אותן לבדיקה לפני שהספר נבנה. אפשר לתקן כל קבוצה וכל שורה.</p></details>
+    <details><summary>בית הדפוס ביקש גלישה וסימני חיתוך. זה אפשרי?</summary><p>כן. בייצוא לדפוס בוחרים גלישה (בדרך כלל 3 מ״מ) וסימני חיתוך. לפני הייצוא נבדקים הגופנים, רזולוציית התמונות והשגיאות שלא אושרו.</p></details>
+    <details><summary>מותר להשתמש בתוכנה לעימוד בתשלום?</summary><p>התוכנה בנויה על מנוע העימוד TypesetOK ומופצת לפי רישיון TOK-NCCL 1.2, שמיועד לשימוש שאינו מסחרי: לימוד ושימוש אישי, עימוד ספר שכתבתם בעצמכם, וספרים שמחולקים בחינם או במחיר העלות. עימוד בתשלום עבור אחרים, הוצאה לאור מסחרית או בית דפוס צריכים רישיון נפרד. הנוסח המלא נמצא בקובץ הרישיון.</p></details>
+  </div>
+</section>
+
+<section class="band close">
+  <div class="wrap">
+    <h2>הספר שלכם, מוכן לדפוס</h2>
+    <p>מורידים, פותחים ספר חדש מקובץ Word, ותוך דקות רואים אותו מעומד.</p>
+    <div class="cta">
+      <a class="btn main" href="https://github.com/sh5616107/keter-hasefer/releases/latest">הורדה ל-Windows</a>
+      <a class="btn ghost" href="guide.html">למדריך המלא</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <span>כתר הספר · עימוד ספרי קודש</span>
+    <span><a href="guide.html">מדריך</a> · <a href="https://github.com/sh5616107/keter-hasefer/releases">כל הגרסאות</a> · מבוסס על TypesetOK, רישיון TOK-NCCL 1.2</span>
+  </div>
+</footer>
+
+<script>
+{
+const box = document.getElementById("spread");
+// Seeded random so the drawing is the same on every load.
+let seed = 7;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const NUMS = ["יב", "יג"];
+
+function draw() {
+  seed = 7;
+  const W = box.clientWidth, H = box.clientHeight;
+  if (!W || !H) return;
+  const pw = Math.min(W * 0.46, H * 0.72), ph = pw * 1.38;
+  const scale = Math.min(1, (H - 16) / ph);
+  const P = pw * scale, Q = ph * scale;
+  const cx = W / 2, top = H - Q + 4;
+  const m = P * 0.1, lh = Q * 0.0215, bar = Math.max(1.5, lh * 0.42);
+  let s = "";
+  // Shadow plane under the open book
+  s += `<ellipse cx="${cx}" cy="${H - 2}" rx="${P * 1.02}" ry="${Q * 0.02}" fill="#000" opacity=".35"/>`;
+  const page = (x0, right) => {
+    let g = `<rect x="${x0}" y="${top}" width="${P}" height="${Q}" fill="#fff"/>`;
+    // gutter shading toward the spine
+    const gx = right ? x0 : x0 + P - P * 0.08;
+    g += `<rect x="${gx}" y="${top}" width="${P * 0.08}" height="${Q}" fill="url(#${right ? "gr" : "gl"})"/>`;
+    const L = x0 + m, R = x0 + P - m, tw = R - L;
+    // running head
+    const hy = top + Q * 0.07;
+    g += `<text x="${(L + R) / 2}" y="${hy}" font-size="${lh * 0.95}" text-anchor="middle" fill="#3a2d22" font-family="Frank Ruhl Libre,serif">${right ? "שם הספר" : "פרק שני"}</text>`;
+    g += `<text x="${right ? R : L}" y="${hy}" font-size="${lh * 0.95}" text-anchor="${right ? "end" : "start"}" fill="#3a2d22" font-family="Frank Ruhl Libre,serif">${right ? NUMS[0] : NUMS[1]}</text>`;
+    g += `<rect x="${L}" y="${hy + lh * 0.45}" width="${tw}" height="${Math.max(.8, lh * .06)}" fill="#3a2d22"/>`;
+    let y = hy + lh * 1.8;
+    const notesTop = top + Q * (right ? 0.79 : 0.74);
+    if (right) {
+      g += `<text x="${(L + R) / 2}" y="${y + lh * 1.2}" font-size="${lh * 2.1}" font-weight="700" text-anchor="middle" fill="#1d1712" font-family="Frank Ruhl Libre,serif">פרק שני</text>`;
+      g += `<image href="orn/div-pomegranates.svg" x="${(L + R) / 2 - tw * 0.28}" y="${y + lh * 1.7}" width="${tw * 0.56}" height="${lh * 1.6}"/>`;
+      y += lh * 4.6;
+    }
+    const cols = right ? 2 : 1, gap = tw * 0.06, cw = (tw - gap * (cols - 1)) / cols;
+    const rows = Math.floor((notesTop - lh * 1.6 - y) / lh);
+    for (let c = 0; c < cols; c++) {
+      const cr = R - c * (cw + gap);
+      for (let r = 0; r < rows; r++) {
+        const yy = y + r * lh;
+        const last = rnd() < 0.13 && r < rows - 1;
+        const first = r === 0 || g.endsWith("<!--p-->");
+        let w = last ? cw * (0.35 + rnd() * 0.45) : cw;
+        let x = last ? cr - w : cr - cw;
+        if (first && !right && r % 7 === 0) g += `<rect x="${cr - cw * 0.16}" y="${yy - bar}" width="${cw * 0.16}" height="${bar * 1.25}" fill="#1d1712"/>`, w -= cw * 0.18, x = cr - cw * 0.18 - w;
+        g += `<rect x="${x}" y="${yy - bar}" width="${w}" height="${bar}" rx="${bar / 2}" fill="#a39a8f"/>`;
+        if (last) g += "<!--p-->";
+      }
+    }
+    if (right) g += `<rect x="${(L + R) / 2 - .4}" y="${y - lh}" width=".8" height="${rows * lh}" fill="#cfc6ba"/>`;
+    // footnotes
+    const sy = notesTop;
+    g += `<rect x="${R - tw * 0.3}" y="${sy}" width="${tw * 0.3}" height="${Math.max(.8, lh * .06)}" fill="#3a2d22"/>`;
+    if (!right) g += `<path d="M${R - tw * 0.15} ${sy - lh * .25}l${lh * .25} ${lh * .25}l${-lh * .25} ${lh * .25}l${-lh * .25} ${-lh * .25}z" fill="#3a2d22"/>`;
+    const nl = lh * 0.78, nb = bar * 0.8;
+    const nrows = Math.floor((top + Q - m * 0.9 - sy - nl) / nl);
+    for (let r = 0; r < nrows; r++) {
+      const yy = sy + nl * (r + 1.3);
+      const last = r === nrows - 1 || rnd() < 0.18;
+      const w = last ? tw * (0.3 + rnd() * 0.5) : tw;
+      g += `<rect x="${R - w}" y="${yy - nb}" width="${w}" height="${nb}" rx="${nb / 2}" fill="#b0a69a"/>`;
+    }
+    return g;
+  };
+  s += `<defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient><linearGradient id="gl" x1="1" x2="0"><stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>`;
+  s += page(cx - P, false) + page(cx, true);
+  s += `<rect x="${cx - .6}" y="${top}" width="1.2" height="${Q}" fill="#000" opacity=".25"/>`;
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="direction:ltr" aria-hidden="true">${s}</svg>`;
+}
+const ro = new ResizeObserver(draw);
+ro.observe(box);
+draw();
+}
+</script>
+</body>
+</html>
